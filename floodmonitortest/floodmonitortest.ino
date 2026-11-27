@@ -1,17 +1,13 @@
-const int LED_PIN = 2;
+/*
+ESP32-C3 Flood Monitor
+Version 1.0 - Basic flood detection
 
-void setup() {
-  Serial.begin(115200);
-  delay(1000);
-  Serial.println("ESP32 Started");
-  pinMode(LED_PIN, OUTPUT);
-}
+Switch closed: FLOOD DETECTED
 
-void loop() {
-  Serial.println("Flood monitor is running");
-  delay(2000);
-  digitalWrite(LED_PIN, HIGH);
-  delay(2000);
-  digitalWrite(LED_PIN,LOW);
-  delay(2000);
-}
+*/
+
+const int FLOAT_SWITCH_PIN = 2;
+
+// States
+bool floodDetected = false;
+bool previousFloodState = false;
