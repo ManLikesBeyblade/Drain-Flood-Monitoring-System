@@ -11,3 +11,4 @@ const int FLOAT_SWITCH_PIN = 2;
 // States
 bool floodDetected = false;
 bool previousFloodState = false;
+

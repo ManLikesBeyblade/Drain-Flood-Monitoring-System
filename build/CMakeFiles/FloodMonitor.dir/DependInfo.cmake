@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ali/Projects/FloodMonitor/src/FloodMonitor.cpp" "CMakeFiles/FloodMonitor.dir/src/FloodMonitor.cpp.o" "gcc" "CMakeFiles/FloodMonitor.dir/src/FloodMonitor.cpp.o.d"
+  "/home/ali/Projects/FloodMonitor/src/NtfyClient.cpp" "CMakeFiles/FloodMonitor.dir/src/NtfyClient.cpp.o" "gcc" "CMakeFiles/FloodMonitor.dir/src/NtfyClient.cpp.o.d"
   "/home/ali/Projects/FloodMonitor/src/main.cpp" "CMakeFiles/FloodMonitor.dir/src/main.cpp.o" "gcc" "CMakeFiles/FloodMonitor.dir/src/main.cpp.o.d"
   "" "FloodMonitor" "gcc" "CMakeFiles/FloodMonitor.dir/link.d"
   )

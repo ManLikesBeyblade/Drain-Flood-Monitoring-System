@@ -85,12 +85,12 @@ clean: CMakeFiles/FloodMonitor.dir/clean
 CMakeFiles/FloodMonitor.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FloodMonitor.dir/build.make CMakeFiles/FloodMonitor.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FloodMonitor.dir/build.make CMakeFiles/FloodMonitor.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ali/Projects/FloodMonitor/build/CMakeFiles --progress-num=1,2,3 "Built target FloodMonitor"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ali/Projects/FloodMonitor/build/CMakeFiles --progress-num=1,2,3,4 "Built target FloodMonitor"
 .PHONY : CMakeFiles/FloodMonitor.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/FloodMonitor.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ali/Projects/FloodMonitor/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ali/Projects/FloodMonitor/build/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/FloodMonitor.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/ali/Projects/FloodMonitor/build/CMakeFiles 0
 .PHONY : CMakeFiles/FloodMonitor.dir/rule
@@ -102,7 +102,7 @@ FloodMonitor: CMakeFiles/FloodMonitor.dir/rule
 # codegen rule for target.
 CMakeFiles/FloodMonitor.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FloodMonitor.dir/build.make CMakeFiles/FloodMonitor.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ali/Projects/FloodMonitor/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target FloodMonitor"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ali/Projects/FloodMonitor/build/CMakeFiles --progress-num=1,2,3,4 "Finished codegen for target FloodMonitor"
 .PHONY : CMakeFiles/FloodMonitor.dir/codegen
 
 # clean rule for target.

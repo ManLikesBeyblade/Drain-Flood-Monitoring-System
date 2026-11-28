@@ -153,6 +153,30 @@ src/FloodMonitor.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FloodMonitor.dir/build.make CMakeFiles/FloodMonitor.dir/src/FloodMonitor.cpp.s
 .PHONY : src/FloodMonitor.cpp.s
 
+src/NtfyClient.o: src/NtfyClient.cpp.o
+.PHONY : src/NtfyClient.o
+
+# target to build an object file
+src/NtfyClient.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FloodMonitor.dir/build.make CMakeFiles/FloodMonitor.dir/src/NtfyClient.cpp.o
+.PHONY : src/NtfyClient.cpp.o
+
+src/NtfyClient.i: src/NtfyClient.cpp.i
+.PHONY : src/NtfyClient.i
+
+# target to preprocess a source file
+src/NtfyClient.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FloodMonitor.dir/build.make CMakeFiles/FloodMonitor.dir/src/NtfyClient.cpp.i
+.PHONY : src/NtfyClient.cpp.i
+
+src/NtfyClient.s: src/NtfyClient.cpp.s
+.PHONY : src/NtfyClient.s
+
+# target to generate assembly for a file
+src/NtfyClient.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FloodMonitor.dir/build.make CMakeFiles/FloodMonitor.dir/src/NtfyClient.cpp.s
+.PHONY : src/NtfyClient.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -189,6 +213,9 @@ help:
 	@echo "... src/FloodMonitor.o"
 	@echo "... src/FloodMonitor.i"
 	@echo "... src/FloodMonitor.s"
+	@echo "... src/NtfyClient.o"
+	@echo "... src/NtfyClient.i"
+	@echo "... src/NtfyClient.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

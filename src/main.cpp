@@ -1,9 +1,13 @@
 #include <iostream>
+#include "config.h"
 #include "FloodMonitor.h"
+#include "NtfyClient.h"
 
 int main() {
+    
 
     FloodMonitor monitor;
+    NtfyClient notifier(NTFY_TOPIC); 
 
     bool running = true;
 
@@ -32,21 +36,37 @@ int main() {
 
         FloodMonitor::Event event = monitor.update(sensorTriggered);
 
-        switch(event) {
+        switch (event) {
 
             case FloodMonitor::Event::FLOOD_DETECTED:
+
                 std::cout << "\nWARNING: FLOOD DETECTED!\n";
+
+                notifier.sendMessage(
+                    "Water level has exceeded the safe threshold!",
+                    "FLOOD WARNING"
+                );
+
                 break;
 
             case FloodMonitor::Event::FLOOD_CLEARED:
+
                 std::cout << "\nFlood cleared. System normal.\n";
+
+                notifier.sendMessage(
+                    "Water level has returned to normal.",
+                    "FLOOD CLEARED"
+                );
+
                 break;
 
             case FloodMonitor::Event::NONE:
+
                 std::cout << "\nNo change in sensor state.\n";
+
                 break;
         }
-        
+
         std::cout << "\nShutting down Flood Monitor.\n";
 
         return 0;

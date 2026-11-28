@@ -160,4 +160,5 @@ CMakeFiles/FloodMonitor.dir/src/main.cpp.o: \
  /usr/include/c++/14/bits/basic_ios.tcc \
  /usr/include/c++/14/bits/ostream.tcc /usr/include/c++/14/istream \
  /usr/include/c++/14/bits/istream.tcc \
- /home/ali/Projects/FloodMonitor/include/FloodMonitor.h
+ /home/ali/Projects/FloodMonitor/include/FloodMonitor.h \
+ /home/ali/Projects/FloodMonitor/include/NtfyClient.h
