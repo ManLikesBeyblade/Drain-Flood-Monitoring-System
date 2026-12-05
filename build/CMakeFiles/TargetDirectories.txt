@@ -1,3 +1,0 @@
-/home/ali/Projects/FloodMonitor/build/CMakeFiles/FloodMonitor.dir
-/home/ali/Projects/FloodMonitor/build/CMakeFiles/edit_cache.dir
-/home/ali/Projects/FloodMonitor/build/CMakeFiles/rebuild_cache.dir
